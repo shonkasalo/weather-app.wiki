@@ -4,7 +4,9 @@ Kokonaisuudessaan harjoitustyö oli erittäin haastava ja todella työllistävä
 
 ## Itsearvointi
 
-Työn laajuuden ja toimivuuden puitteissa ehdottaisin itselleni arvosanaa 5. Perustelen valintaani erittäin suuren työmäärän lisäksi sillä, että työssä käytetty tyylit/rakenteet/ratkaisut ovat hyvin lähellä oikeassa työelämässä tehtyä sovellusta.
+Työn laajuuden ja toimivuuden puitteissa ehdottaisin itselleni arvosanaa 5. Perustelen valintaani erittäin suuren työmäärän lisäksi sillä, että työssä käytetty tyylit/rakenteet/ratkaisut ovat hyvin lähellä oikeassa työelämässä tehtyä sovellusta. Erityisesti React-komponenttien käyttö ja datan siirtäminen komponenttien välillä vaati paljon opettelua.
+
+Sivustolla on käytetty toistuvia komponentteja viisaasti, esimerkiksi "latausspinneri" on määritelty kerran React-komponentiksi, jota voidaan kutsua eri osissa sovellusta.
 
 <table>
 <thead>
