@@ -13,7 +13,7 @@ Työ koostuu käytännössä kokonaan Reactista, jota käytettiin hieman opintoj
 <thead>
 <tr>
 <th align="center"><a href="https://github.com/SamiHonkasalo/weather-app/wiki/Home">Edellinen Sivu</a></th>
-<th align="center"><a href="https://github.com/SamiHonkasalo/weather-app/wiki/Rakenne">Edellinen Sivu</a></th>
+<th align="center"><a href="https://github.com/SamiHonkasalo/weather-app/wiki/Rakenne">Seuraava Sivu</a></th>
 </tr>
 </thead>
 <table/>
