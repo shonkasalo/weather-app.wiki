@@ -3,6 +3,7 @@ Harjoitustyönä on tehty selaimessa toimiva sääsovellus, jolla voidaan hakea 
 Työssä käytettyjä tekniikoita:
 * React
 * React-Router
+* CanvasJS
 * HTML5
 * CSS
 * Axios
