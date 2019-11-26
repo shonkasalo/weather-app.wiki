@@ -8,3 +8,12 @@ Työssä käytettyjä tekniikoita:
 * Axios
 
 Työ koostuu käytännössä kokonaan Reactista, jota käytettiin hieman opintojakson loppupuolella. Sovellus on ns. "SPA" (Single Page Application), mutta React-Router-lisäosaa käyttämällä sivustolle saatiin tehtyä "eri sivuja". Axios-lisäosaa käytettiin API-rajapintojen yhteydessä.
+
+<table>
+<thead>
+<tr>
+<th align="center"><a href="https://github.com/SamiHonkasalo/weather-app/wiki/Home">Edellinen Sivu</a></th>
+<th align="center"><a href="https://github.com/SamiHonkasalo/weather-app/wiki/Rakenne">Edellinen Sivu</a></th>
+</tr>
+</thead>
+<table/>
