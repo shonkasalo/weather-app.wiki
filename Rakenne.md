@@ -170,7 +170,7 @@ Projektissa käytetään CSS-moduuleita, jotka mahdollistavat saman luokkanimen 
 <table>
 <thead>
 <tr>
-<th align="center"><a href="https://github.com/SamiHonkasalo/weather-app/wiki/Rakenne">Edellinen Sivu</a></th>
+<th align="center"><a href="https://github.com/SamiHonkasalo/weather-app/wiki/Johdanto">Edellinen Sivu</a></th>
 <th align="center"><a href="https://github.com/SamiHonkasalo/weather-app/wiki/UML-Kaavio">Seuraava Sivu</a></th>
 </tr>
 </thead>
