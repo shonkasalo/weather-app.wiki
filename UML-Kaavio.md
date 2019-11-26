@@ -1,6 +1,6 @@
 Sovelluksen UML-Kaavio:
 
-![UML](https://github.com/SamiHonkasalo/weather-app/blob/master/raporting/UML.JPG)
+![UML](https://raw.githubusercontent.com/SamiHonkasalo/weather-app/master/raporting/uml_diagram.jpg)
 
 UML-kaaviossa ilmenee sovelluksen päärakenne.
 
