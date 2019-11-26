@@ -1,0 +1,1 @@
+Sovelluksen UML-Kaavio:
