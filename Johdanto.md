@@ -1,5 +1,7 @@
 Harjoitustyönä on tehty selaimessa toimiva sääsovellus, jolla voidaan hakea minkä tahansa kaupungin tämän hetkinen sää, sekä tulevan kymmenen päivän sää.
 
+Harjoitustyö tehtiin yksin ja sen teki Sami Honkasalo, TTV19SM.
+
 Työssä käytettyjä tekniikoita:
 * React
 * React-Router
