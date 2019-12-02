@@ -13,7 +13,7 @@ Työssä käytettyjä tekniikoita:
 Työ koostuu käytännössä kokonaan Reactista, jota käytettiin hieman opintojakson loppupuolella. Sovellus on ns. "SPA" (Single Page Application), mutta React-Router-lisäosaa käyttämällä sivustolle saatiin tehtyä "eri sivuja". Axios-lisäosaa käytettiin API-rajapintojen yhteydessä.
 
 Sovellus käyttää kahta eri rajapintaa. Ensimmäisellä etsitään hakutulokseen sopivia kaupunkeja ja toisella haetaan etsittävän kaupungin säätietoja. Jälkimmäiseen rajapintaan tehdään yhteensä kolme eri kutsua (nykyinen sää, viiden päivän sää ja kymmenen päivän sää). Käytetyt rajapinnat ovat:
-* [https://rapidapi.com/dev132/api/city-geo-location-lookup](https://rapidapi.com/dev132/api/city-geo-location-lookup)
+* [https://rapidapi.com/wirefreethought/api/geodb-cities](https://rapidapi.com/wirefreethought/api/geodb-cities)
 * [https://rapidapi.com/community/api/open-weather-map](https://rapidapi.com/community/api/open-weather-map)
 
 
